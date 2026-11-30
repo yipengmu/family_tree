@@ -69,7 +69,7 @@ npm run dev
 | [localhost:3000/app/demo](http://localhost:3000/app/demo) | 只读示范家谱     |
 | [localhost:3003/health](http://localhost:3003/health)     | Express 健康检查 |
 
-手机号验证码、邮件、媒体上传、图片解析和语音识别需要各自的服务配置。按要联调的功能查看 [环境变量模板](./.env.example) 和 [系统架构说明](./SPEC.md#7-系统架构)。服务端密钥保存在 `.env` 或部署环境，避免使用 `REACT_APP_*` 前缀。
+联调手机号注册和找回密码时，需配置阿里云短信认证凭据、签名和模板，变量见 [短信认证配置](./lib/aliyunSmsAuth.js)。邮件、媒体上传、图片解析和语音识别的配置见 [环境变量模板](./.env.example) 和 [系统架构说明](./SPEC.md#7-系统架构)。服务端密钥保存在 `.env` 或部署环境，避免使用 `REACT_APP_*` 前缀。
 
 ### 代码入口
 
