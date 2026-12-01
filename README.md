@@ -18,7 +18,7 @@
 
 这段约 13 分钟的演示介绍了谱里的起点，并现场展示如何浏览示范家谱、查看人物志和用语音记录家人的故事。
 
-[![播放谱里产品介绍视频](./assets/readme/product-video-cover.jpg)](https://tree.tatababa.top/assets/readme/puli-product-intro.mp4)
+[![谱里官网首页截图，点击播放产品介绍视频](./assets/readme/product-video-cover.png)](https://tree.tatababa.top/assets/readme/puli-product-intro.mp4)
 
 [播放产品介绍](https://tree.tatababa.top/assets/readme/puli-product-intro.mp4) · [从仓库获取 MP4](./public/assets/readme/puli-product-intro.mp4)
 
